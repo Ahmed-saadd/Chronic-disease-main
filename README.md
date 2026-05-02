@@ -132,9 +132,9 @@ Risk Detect helps:
 
 ## 👨‍💻 Team
 
-Ahmed Saad
-Yousef Sameh
-Ahmed Hossam
+Ahmed Saad,
+Yousef Sameh,
+Ahmed Hossam,
 Mohamed Rashwan
 
 ---
